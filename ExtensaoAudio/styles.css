@@ -1,0 +1,75 @@
+body {
+  width: 320px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+.header {
+  background-color: #ff7139;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.list-container {
+  padding: 10px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.loading, .empty {
+  text-align: center;
+  color: #777;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+.audio-item {
+  background: white;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.audio-name {
+  font-weight: bold;
+  font-size: 13px;
+  word-break: break-all;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.audio-meta {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.download-btn {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+  background-color: #005a9e;
+}
